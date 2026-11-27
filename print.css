@@ -1,0 +1,13 @@
+/* Hoja de impresión para la edición web del libro.
+   En pantalla no cambia nada; al imprimir o guardar como PDF
+   el contenido sale como un libro limpio. */
+@media print {
+  @page { margin: 2cm; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body { font-family: Georgia, "Times New Roman", serif; font-size: 12pt; line-height: 1.55; }
+  nav, header .acciones, .no-print, button, .boton, .btn, footer .redes { display: none !important; }
+  a { color: #000 !important; text-decoration: none !important; }
+  img { max-width: 100% !important; page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  section, article { page-break-inside: avoid; }
+}

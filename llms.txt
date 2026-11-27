@@ -1,0 +1,8 @@
+# Memorias de historias que son puro cuento
+
+> Edición web gratuita del dossier de memorias del Festival Internacional Puro Cuento (Costa Rica): la historia de 18 ediciones de narración oral escénica desde 2002, sus cuenteros y su archivo fotográfico. Lo publica la Fundación Festival Puro Cuento.
+
+## Enlaces
+- Leer en línea: https://cuentero13.github.io/Memorias-de-historias-que-son-puro-cuento/
+- Fundación Festival Puro Cuento: https://festivalpurocuento.com
+- Escuela Nacional de Narración Oral Escénica: https://escuela-narracion-oral.vercel.app
